@@ -31,6 +31,9 @@ Prior to building anything or starting the design process, our first step was to
     - The user follows the cues at their own pace. As the session continues, the outline light gradually softens and dims from blueish-purple lights to no light, while the pond becomes still and the lilies gently close.
     - The scene can shift toward a quieter, nighttime look, with subtle stars or fireflies, then end with a gentle prompt to wind down or return to their day.
 
+<img src="../imgs/concept_confident.jpg" width="300">
+<img src="../imgs/concept_calm.jpg" width="300">
+
 After doing some research for both of these devices and concepts, we decided to go with the interactive affirmations mirror because the scope of this concept was more defined and it focused on one theme versus the interactive coffee table as it had multiple use cases. Given the time and resources we had, we decided that the interactive affirmations mirror was more feasible.
 
 ## Plan
@@ -87,7 +90,9 @@ Visualizer: https://editor.p5js.org/pallvisrinivas/sketches/MJa5ypkMr
 
 We created interaction storyboards to map out the user experience for each of the mirror's three modes. These helped us visualize how users would select a mode through hand gestures, interact with the on-screen instructions, and receive feedback through the animations and LED lights.
 
-<!-- Add storyboard images here -->
+<img src="../imgs/storyboard_confident.jpg" width="600">
+<img src="../imgs/storyboard_calm.jpg" width="600">
+<img src="../imgs/storyboard_stretch.jpg" width="600">
 
 ### 2. Creating the Visuals
 
@@ -95,15 +100,17 @@ We agreed upon the visuals after discussing and hashing out the storyboard and k
 
 As a team, we decided to utilize p5.js, a web-based generative art platform that enables us to make designs that are responsive to various different types of input. We leveraged Claude Code to help generate code to make our visualizations. The initial component we designed were the lotus visuals, as we wanted them to open and close when prompted. The lighting and colors used to depict the lotuses during different times of day and modes smoothly changed as the user went between modes. While the lotus visualization was perfected, the visualizations didn’t yet include the different modes that we aimed to include, notably Confident, Calm, Stretch.
 
-We added modes for Confident and Calm to induce the user to repeat positive affirmations and practice mindful breathing. In the Confident mode, the mic on the device picks up on the audio the user is saying and checks if it matches the affirmation on the screen, only then does the next affirmation appear.
+<img src="../imgs/lotus_visuals.jpg" width="600">
 
-<!-- Add visualization images here -->
+We added modes for Confident and Calm to induce the user to repeat positive affirmations and practice mindful breathing. In the Confident mode, the mic on the device picks up on the audio the user is saying and checks if it matches the affirmation on the screen, only then does the next affirmation appear.
 
 Upon testing on the Pi and playing the visualizer on the monitor, we realized that we needed to rotate the visualization by 90 degrees to fill the entire screen; we tried altering the setting, but we found this method to be the easiest and most intuitive. We also tested by putting the mirror in front of it to get a feel for what the overall device looked and felt like from a user's perspective.
 
-<!-- Add testing images here -->
+<img src="../imgs/first_mirror_test.jpg" width="500">
 
 We noticed that although the visualizations looked nice on a normal computer screen and the monitor, it was far too dull to easily be seen through the two-way mirror. To improve this, we enhanced the colors in the visualization to make them even brighter and vibrant, as this will inevitably become duller once we construct the frame and add our two way mirror again.
+
+<img src="../imgs/brighter_visuals.jpg" width="500">
 
 ### 3. Making the Pi interactive
 
@@ -111,13 +118,13 @@ We noticed that although the visualizations looked nice on a normal computer scr
 
 As we were unable to find a frame without a glass pane that would hold the monitor as well as the mirror adequately, we decided to build the frame of the mirror. Our first step was to identify the different pieces we needed. To do that, we made a blueprint of how we wanted the frame to look like along with the dimensions of different pieces we needed.
 
-<!-- Add blueprint image here -->
+<img src="../imgs/frame_blueprint.jpg" width="500">
 
 This image demonstrated how we wanted the mirror to be built. Our goal was to make the mirror resemble a vanity mirror and also be able to hide the monitor. In order to build the frame, we decided to use plywood and screws to hold different parts of the frame together.
 
-To create the frame, we measured the monitor and the mirror which helped us determine the different pieces of wood we needed as shown above in the picture. This included pieces to create the edges of the mirror, hide the monitor, and hold the monitor in place.
+<img src="../imgs/frame_measurements.jpg" width="500">
 
-<!-- Add wood pieces image here -->
+To create the frame, we measured the monitor and the mirror which helped us determine the different pieces of wood we needed as shown above in the picture. This included pieces to create the edges of the mirror, hide the monitor, and hold the monitor in place.
 
 For the edges of the mirror, we cut the plywood into four skinny trapezoids so they would fit and not overlap when we assembled the frame. The dimensions were:
 
@@ -133,20 +140,23 @@ Lastly, we cut three pieces of plywood to help hold the monitor in place behind 
 
 Once we cut all these pieces of wood we started to put the frame together.
 
-<!-- Add frame assembly images here -->
+<img src="../imgs/frame_assembly.jpg" width="400">
+<img src="../imgs/frame_box.jpg" width="400">
 
 Since the three pieces we cut to hold the monitor ended up being too long, we found a metal piece which allowed us to attach the monitor to one of the three pieces which we attached to the frame.
 
-<!-- Add monitor mount image here -->
+<img src="../imgs/frame_monitor_1.jpg" width="400">
+<img src="../imgs/frame_monitor_2.jpg" width="400">
 
 Once we built the frame, this is what the mirror looked like.
 
-<!-- Add built frame image here -->
+<img src="../imgs/frame_done.jpg" width="500">
 
 As a final touch, we also added LEDs. As stated above, the LEDs helped communicate to the user that the system received the user’s input. It also provided additional cues such as a progress bar for the stretching and guided breathing countdown.
 
-<!-- Add LED image here -->
+<img src="../imgs/final_leds.jpg" width="500">
 
 After putting everything together including the pi and visualizer, this was what the final product looked like.
 
-<!-- Add final product images here -->
+<img src="../imgs/final_mirror.jpg" width="500">
+
