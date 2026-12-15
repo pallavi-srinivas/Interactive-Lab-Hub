@@ -419,6 +419,10 @@ If we had the chance to build the full product, somethings we would incorporate,
 | Alina Patel | Experience design, visuals/animations, hardware support | Created the concept of the mirror and what each mode should do, provided support for the physical build |
 | Abiola Bolaji | Hardware and physical engineering | Programmed the Pi and implemented the interactions so users can actually test out the product |
 
+## Personal Reflection
+
+I personally loved toying around with p5js again and working with generative art tools, as it is kind of what drew me into design, media arts, and computational media in the first place. However, something that surprised me that I enjoyed the most was working in the MakerLab and utilizing the woodshop to construct the frame that holds the monitor in place. I had a lot of fun working with a wide variety of mediums to build a project I believe would greatly benefit large groups of people. Mindfulness is a concept that is truly lacking in modern society with social media, AI, and other avenues that offer instant gratification and dopamine bursts, something that is not beneficial in the long run. I think in the future I would like to see if such a tool can be made honestly WITHOUT a Raspberry Pi and simply the components of a monitor. I want to see if I can build a smaller version of this that I can use!
+
 ## Other Resources 
 
 [Instructions on How to Create the Mirror](https://www.instructables.com/How-to-Build-a-Raspberry-Pi-Smart-Mirror/) 
